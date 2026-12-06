@@ -1,0 +1,16 @@
+[project]
+name = "odoo-addons-oca-knowledge"
+version = "20.0.20261203.0"
+dependencies = [
+    "odoo-addon-document_knowledge==20.0.*",
+    "odoo-addon-document_page==20.0.*",
+    "odoo-addon-document_page_access_group==20.0.*",
+    "odoo-addon-document_page_partner==20.0.*",
+    "odoo-addon-document_page_reference==20.0.*",
+    "odoo-addon-document_url==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]
